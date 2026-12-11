@@ -26,7 +26,7 @@ DTDS = {"dtbook": "dtbook-2005-3.dtd", "ncx": "ncx-2005-1.dtd", "resources": "re
 DAISY_RATES = {44100, 22050, 11025}
 HOUSE_RATE, HOUSE_CHANNELS, HOUSE_KBPS = 22050, 1, 96
 # The house style asks for a second of silence at each edge, and converting the audio adds
-# it. Its own reference book (0369940) starts with 1.3 s and ends with 0.25 s in
+# it. One professionally read book starts with 1.3 s and ends with 0.25 s in
 # half of its files, so a shorter ending is only reported when there is almost none.
 HOUSE_EDGE_MS = 1000
 MIN_LEAD_MS, MIN_TAIL_MS = 900, 150
