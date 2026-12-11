@@ -1,0 +1,9 @@
+fastapi==0.115.12
+uvicorn==0.34.0
+lxml==6.1.3
+numpy==2.4.4
+# Trae su propio ffmpeg: no hay que instalarlo aparte.
+imageio-ffmpeg==0.6.0
+# Solo para las pruebas.
+pytest==8.3.5
+httpx==0.28.1

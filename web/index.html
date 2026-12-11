@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prueba audiolibros de cualquier proveedor: encuentra los errores, escúchalos y corrígelos.">
+  <meta name="color-scheme" content="light dark">
+  <title>Soni2 Audio Quality</title>
+  <link rel="icon" href="soni2-icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <header class="top">
+    <a class="brand" href="#/"><img src="soni2-logo.svg" alt="Soni2" width="353" height="83"><span>Audio Quality</span></a>
+    <nav id="top-nav" aria-label="Principal"></nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <p id="live" class="hidden" role="status"></p>
+  <div id="toast" role="alert"></div>
+  <noscript>Soni2 Audio Quality necesita JavaScript.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
